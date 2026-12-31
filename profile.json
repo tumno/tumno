@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "login": "tumno",
+  "seed": "#D4DDE4",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stats",
+    "projects",
+    "stack",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "yoo! my name is",
+    "name": "",
+    "subtitle": "i like to build simple operating  systems, wayland tools, and offline creative software, alongside terminal tools! I'm not always active.",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "australia "
+      },
+      {
+        "icon": "code",
+        "label": "c, rust, sh, cpp and html"
+      }
+    ]
+  },
+  "about": {
+    "title": "abt me",
+    "items": [
+      {
+        "icon": "school",
+        "label": "14yo dev"
+      },
+      {
+        "icon": "pets",
+        "label": "has a cat and a dog"
+      },
+      {
+        "icon": "palette",
+        "label": "likes sleek early 00s ui"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Mac Pro 1,1 2007 32GB 2.5TB"
+      },
+      {
+        "icon": "speaker_phone",
+        "label": "Oneplus 12R Cool Blue 16GB 256GB"
+      }
+    ]
+  },
+  "stack": {
+    "title": "thingos",
+    "groups": [
+      {
+        "title": "lang",
+        "items": [
+          {
+            "icon": "brand:c",
+            "label": ""
+          },
+          {
+            "icon": "brand:rust",
+            "label": ""
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": ""
+          }
+        ]
+      },
+      {
+        "title": "stuff I use",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@moetumno"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "1065808524627685507"
+      },
+      {
+        "icon": "brand:reddit",
+        "url": "https://www.reddit.com/u/itsdemon_neko/s/ScUD9s6Pew"
+      },
+      {
+        "icon": "brand:steam",
+        "url": "https://steamcommunity.com/id/moetumno/"
+      },
+      {
+        "icon": "brand:pinterest",
+        "url": "https://pin.it/1Vekw3xvE"
+      }
+    ],
+    "variant": "chip",
+    "fill": "filled",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "website",
+        "url": "tumno.nekoweb.org",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
